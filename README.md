@@ -15,7 +15,7 @@ A transistor-level **CMOS SRAM cell** study comparing a conventional **6T SRAM**
 | Technology (reported) | 180 nm CMOS PDK, VDD = 1.8 V, T = 27 °C |
 | Raw data included | 3 DC-sweep CSV exports (`tgate1.csv`, `tgate2.csv`, `tgates0.csv`) |
 | Verified result | Hold SNM = **644.54 mV** (35.8% of 1.8 V VDD), recomputed from CSV |
-| Authors | Madan Singh (202610101), Priyanshu Bahuguna (202610102) |
+| Authors | Madan Singh, Priyanshu Bahuguna) |
 | Mentor | Prof. (Dr.) Abhay Sharma, Head, Dept. of ECE |
 | Institution | Graphic Era (Deemed to be University), Dehradun |
 | Academic session | 2026–2027 (as stated in report) |
