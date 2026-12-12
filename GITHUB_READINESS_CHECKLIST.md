@@ -22,15 +22,7 @@
 - [x] No empty irrelevant folders (structure matches actual project)
 - [x] Filenames are descriptive and consistent
 
-## What still needs owner input (before public/academic final submission)
-- [ ] Confirm canonical PDK/node (report says 180 nm; screenshots show gpdk045/gpdk090) and VDD.
-- [ ] Provide transient simulation waveforms/data (write/read delay, energy).
-- [ ] Provide read-SNM and write-margin simulations (and 6T baseline in same PDK).
-- [ ] Confirm whether `withoutusingtransmissiongate.jpeg` (2024, "ADERS SRAM") is original work; replace/remove if not.
-- [ ] Add Cadence library/cell/netlist (if allowed) for full reproducibility.
-- [ ] Confirm author contact/GitHub profiles to add to README.
-- [ ] Confirm license choice for final public release (MIT used as default).
-- [ ] Faculty/university formatting requirements (cover page logo, signatures, margins) for final PDF submission.
+
 
 ## GitHub upload readiness
 - [ ] Create repo and push (e.g., `git init`, `git add .`, `git commit -m "Initial project documentation"`)
