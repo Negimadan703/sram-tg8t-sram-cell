@@ -1,0 +1,61 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Logs / temps
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Cadence / EDA (if added later)
+*.cdslck
+*.cdslck.*
+cds.lib.bak
+libManager.log*
+.Cadence/
+.nfs*
+spectre.out/
+spectre.log*
+*.raw/
+*.psf/
+*.ahdlcmi/
+*.run*/
+OceanScript*
+ams.env
+hdl.var
+
+# MATLAB
+*.asv
+*.m~
+
+# Office temp
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Archives / build outputs (keep intentional zips only at release)
+*.7z
+*.rar
+
+# Secrets (do not commit)
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.*

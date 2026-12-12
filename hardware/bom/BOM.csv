@@ -1,0 +1,13 @@
+Reference/ID,Component / Item,Specifications / Value,Manufacturer / MPN,Quantity,Estimated Unit Price (INR),Total Price (INR),Supplier / Source,Remarks
+"N1,N2",NMOS transistor (pull-down driver),"W=1.0 µm, L=180 nm (reported); verify PDK",PDK device (To Be Provided),2,N/A (simulation),N/A,Cadence PDK library,Reported in project report; schematic screenshots show different PDK labels (gpdk090/gpdk045) — confirm
+"P1,P2",PMOS transistor (pull-up load),"W=0.5 µm, L=180 nm (reported); verify PDK",PDK device (To Be Provided),2,N/A (simulation),N/A,Cadence PDK library,Cross-coupled inverter pull-ups
+"AX1,AX2",NMOS access transistor (6T baseline),"W=0.5 µm, L=180 nm (reported)",PDK device (To Be Provided),2,N/A (simulation),N/A,Cadence PDK library,Conventional 6T access path (baseline concept)
+"TG_N1,TG_N2",NMOS transistor (TG access),W/L To Be Confirmed (reported 0.5µm/180nm class),PDK device (To Be Provided),2,N/A (simulation),N/A,Cadence PDK library,Part of transmission gate access
+"TG_P1,TG_P2",PMOS transistor (TG access),"W=0.5 µm, L=180 nm (reported); verify PDK",PDK device (To Be Provided),2,N/A (simulation),N/A,Cadence PDK library,Provides strong logic-'1' transfer in TG
+INV-WL,CMOS inverter (WL_bar generator),Sizing To Be Provided,PDK device (To Be Provided),2 transistors,N/A (simulation),N/A,Cadence PDK library,Present in TG schematic; not sized in report
+VDD,DC voltage source (testbench),1.8 V (reported),N/A (simulation source),1,N/A,N/A,Cadence ADE/Spectre,Confirm nominal VDD for selected PDK
+VSWEEP,DC sweep source (testbench),"0 to 1.8 V, 0.036 V step, 51 points",N/A (simulation source),1,N/A,N/A,Cadence ADE/Spectre,Used for VTC/SNM extraction; verified in CSV
+TOOL-1,Cadence Virtuoso,IC 6.1.8 (reported),Cadence Design Systems,1 license,To Be Provided,To Be Provided,Institution/license provider,Schematic capture
+TOOL-2,Cadence Spectre,Reported (via ADE),Cadence Design Systems,1 license,To Be Provided,To Be Provided,Institution/license provider,Circuit simulation
+TOOL-3,MATLAB / Python,MATLAB Online (reported); Python+matplotlib used for repo reproduction,MathWorks / Python,1,To Be Provided / Free,To Be Provided / Free,—,SNM extraction & plotting
+PDK-1,CMOS PDK,Reported: 180 nm (generic/TSMC). Screenshots show gpdk045/gpdk090 labels — CONFIRM,To Be Provided,1,To Be Provided,To Be Provided,Institution/PDK provider,Critical: PDK/node must be confirmed before final publication
